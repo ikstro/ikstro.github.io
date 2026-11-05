@@ -20,9 +20,9 @@ Also written as: Євген Пешинський, Евгений Пешинск�
 - PAX Pitch (2026): a presentation and content studio that researches, plans, builds decks and video, and publishes with approvals in Telegram.
 - Web and promo design: paximizer.com, wind2ride.app and the WebSky Tech promo site.
 - Wind2Ride (2025–now): his own route planner for cyclists that reads the wind; App Store and Google Play; 600+ riders; built solo.
-- Tools: Muse (Claude Code skill, open source), Language Tutor (open source), Chameleon and Follow the Path (Figma plugins), claude-commit (VS Code).
 - PAX-KB: a knowledge base for AI agents: RAG over 10,005 fragments, an MCP server with 8 tools.
 - Earlier, at WebSkyTech (websky.tech, 2021–2023): the WX booking engine (booking products used by 20+ airlines; +5% conversion in an A/B test, preliminary), a white-label airline website, CDP v1.
+- Tools: Kryakl (Крякл in Ukrainian; a free Windows app to work faster and learn English along the way, offline, nothing leaves the computer; https://ikstro.com/kryakl/), Muse (Claude Code skill, open source), Tutor (Claude Code plugin, open source), Chameleon and Follow the Path (Figma plugins).
 
 ## Contact
 

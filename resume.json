@@ -43,7 +43,7 @@
       "startDate": "2023",
       "summary": "Customer data platform and AI products for airlines. I lead the front-end architecture in a team of five and run design and delivery through AI agents.",
       "highlights": [
-        "Paximizer CDP (in production): Built the agentic pipeline from design to development — a Claude Code harness of 5 agents and 13 skills: research, an HTML prototype in two variants so the business picks the best solution, production code on the design system, AI QA — so a feature goes from task to tested code in days, not weeks, with no Figma stage or separate design department.",
+        "Paximizer CDP (in production): Built the agentic pipeline from design to development — a Claude Code harness of 5 agents and 13 skills: research, an HTML prototype in two variants so the business picks the best solution, production code on the design system, AI QA — so a feature goes from task to tested code in days, not weeks, with no Figma stage or design department.",
         "Paximizer CDP (in production): Built the design system in code: 96 components in 3 tiers (base, domain, AI) and 1,309 Storybook stories.",
         "Paximizer CDP (in production): About half of the front end came out of my agent sessions (393 of 777 commits).",
         "Paximizer CDP (in production): A tester skill walks every flow as a real client, role by role — testing went from weeks to hours; in the last run it caught 70% of a human tester's finds, and the human missed 80% of its.",
@@ -85,7 +85,7 @@
       "startDate": "1997",
       "endDate": "2010",
       "highlights": [
-        "Print and web for ad agencies, TV and radio companies and printing houses: branding, outdoor, layout and typography."
+        "Print and web for ad agencies, TV, radio and printing houses: branding, outdoor, layout, typography."
       ]
     }
   ],
@@ -101,12 +101,13 @@
     },
     {
       "name": "Tools and open source",
-      "description": "Skills, plugins and extensions built for real, repeated work — each removes a manual step for good.",
+      "description": "Skills, plugins and apps built for real, repeated work — each removes a manual step for good.",
       "url": "https://github.com/ikstro",
       "highlights": [
+        "Kryakl: a free Windows app to work faster and learn English along the way; offline, nothing leaves the computer; began as a tool for myself, now used by friends.",
         "Muse: a Claude Code skill that finds a design direction and builds it within the design system; open source; it did a studio's design exploration for this site in one session.",
-        "Language Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open source.",
-        "Chameleon and Follow the Path: Figma plugins on Figma Community. claude-commit: a VS Code extension."
+        "Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open source.",
+        "Chameleon and Follow the Path: Figma plugins on Figma Community."
       ]
     }
   ],
@@ -150,7 +151,7 @@
     {
       "name": "Talking to AI — and arguing with it",
       "keywords": [
-        "Plan first, approved before any work starts; clear rules for what it may and may not do; I weigh its proposals, argue when they're wrong, and ask for options and methods, not just answers."
+        "Plan first, approved before any work starts; clear rules for what it may and may not do; I weigh its proposals, argue when they're wrong, and ask for options, not just answers."
       ]
     },
     {
@@ -168,7 +169,7 @@
     {
       "name": "If a tool is missing, I build it",
       "keywords": [
-        "A tutor for my English, a status bar for my limits, palettes for Figma — plugins and skills for my own repeated work."
+        "A tutor for my English, a status bar for my limits, palettes for Figma."
       ]
     },
     {
@@ -217,6 +218,6 @@
   "meta": {
     "canonical": "https://ikstro.com/cv/",
     "version": "v1.0.0",
-    "lastModified": "2026-10-26T19:15:48"
+    "lastModified": "2026-11-05T14:11:53"
   }
 }

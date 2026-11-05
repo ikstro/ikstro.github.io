@@ -24,7 +24,7 @@ Paximizer CDP (in production)
 - Built the agentic pipeline from design to development — a Claude Code harness of 5 agents and 13
   skills: research, an HTML prototype in two variants so the business picks the best solution,
   production code on the design system, AI QA — so a feature goes from task to tested code in days,
-  not weeks, with no Figma stage or separate design department.
+  not weeks, with no Figma stage or design department.
 - Built the design system in code: 96 components in 3 tiers (base, domain, AI) and 1,309 Storybook
   stories.
 - About half of the front end came out of my agent sessions (393 of 777 commits).
@@ -76,8 +76,8 @@ Lead Web Designer — Cloudlessons / freelance
 
 Graphic Designer — Freelance and agencies
 1997–2010
-- Print and web for ad agencies, TV and radio companies and printing houses: branding, outdoor,
-  layout and typography.
+- Print and web for ad agencies, TV, radio and printing houses: branding, outdoor, layout,
+  typography.
 
 
 PROJECTS
@@ -89,14 +89,14 @@ A route planner for cyclists that reads the wind. Solo product, 2025 to present.
 - 600+ riders, 10 API integrations, 415+ commits, 9 releases; clubs and group rides.
 
 Tools and open source
-Skills, plugins and extensions built for real, repeated work — each removes a manual step for good.
-· github.com/ikstro
+Skills, plugins and apps built for real, repeated work — each removes a manual step for good. ·
+github.com/ikstro
+- Kryakl: a free Windows app to work faster and learn English along the way; offline, nothing leaves
+  the computer; began as a tool for myself, now used by friends.
 - Muse: a Claude Code skill that finds a design direction and builds it within the design system;
   open source; it did a studio's design exploration for this site in one session.
-- Language Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open
-  source.
-- Chameleon and Follow the Path: Figma plugins on Figma Community. claude-commit: a VS Code
-  extension.
+- Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open source.
+- Chameleon and Follow the Path: Figma plugins on Figma Community.
 
 
 SKILLS
@@ -115,14 +115,14 @@ Hard skills
 
 Soft skills
 - Talking to AI — and arguing with it: Plan first, approved before any work starts; clear rules for
-  what it may and may not do; I weigh its proposals, argue when they're wrong, and ask for options
-  and methods, not just answers.
+  what it may and may not do; I weigh its proposals, argue when they're wrong, and ask for options,
+  not just answers.
 - Knowing what not to hand to AI: AI where it pays off; a ready-made engine, a script or a drawing
   where it doesn't; animation only where it explains something.
 - Owning the problem: From the first question to the shipped thing; remote, across time zones, in
   English.
 - If a tool is missing, I build it: A tutor for my English, a status bar for my limits, palettes for
-  Figma — plugins and skills for my own repeated work.
+  Figma.
 
 Keywords: Design Engineer, Design Technologist, Design Systems, Design Tokens, Token Studio, Figma,
 Storybook, Claude Code, AI agents, agentic workflows, MCP, RAG, prototyping, UX/UI, enterprise SaaS,
