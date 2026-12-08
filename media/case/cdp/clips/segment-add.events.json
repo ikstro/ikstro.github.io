@@ -1,0 +1,58 @@
+[
+  {
+    "t": 0,
+    "x": 559,
+    "y": 693,
+    "kind": "hold",
+    "label": "start"
+  },
+  {
+    "t": 0.66,
+    "x": 402,
+    "y": 659,
+    "kind": "click",
+    "label": "add-property"
+  },
+  {
+    "t": 1.02,
+    "x": 430,
+    "y": 701,
+    "kind": "click",
+    "label": "search-field"
+  },
+  {
+    "t": 1.76,
+    "x": 426,
+    "y": 739,
+    "kind": "click",
+    "label": "pick-property"
+  },
+  {
+    "t": 2.19,
+    "x": 474,
+    "y": 623,
+    "kind": "click",
+    "label": "open-value"
+  },
+  {
+    "t": 2.64,
+    "x": 493,
+    "y": 761,
+    "kind": "click",
+    "label": "pick-value"
+  },
+  {
+    "t": 3.06,
+    "x": 750,
+    "y": 838,
+    "kind": "click",
+    "label": "apply"
+  },
+  {
+    "t": 3.26,
+    "x": 750,
+    "y": 838,
+    "kind": "state",
+    "label": "chip-landed"
+  }
+]

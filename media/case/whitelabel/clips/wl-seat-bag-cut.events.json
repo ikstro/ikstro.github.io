@@ -1,0 +1,107 @@
+[
+ {
+  "t": 0.467,
+  "x": 433,
+  "y": 1100,
+  "kind": "beat",
+  "label": "The whole cabin, to the last row",
+  "src": 0.46
+ },
+ {
+  "t": 4.483,
+  "x": 327,
+  "y": 595,
+  "kind": "hover",
+  "label": "Seat 2A",
+  "src": 4.48
+ },
+ {
+  "t": 4.933,
+  "x": 327,
+  "y": 595,
+  "kind": "beat",
+  "label": "Seat 2A: its price",
+  "src": 4.93
+ },
+ {
+  "t": 5.067,
+  "x": 327,
+  "y": 595,
+  "kind": "click",
+  "label": "Choose seat 2A",
+  "src": 5.06
+ },
+ {
+  "t": 5.067,
+  "x": 327,
+  "y": 595,
+  "kind": "beat",
+  "label": "The seat sinks under the press",
+  "src": 5.06
+ },
+ {
+  "t": 5.183,
+  "x": 1153,
+  "y": 331,
+  "kind": "beat",
+  "label": "The seat lands in the order",
+  "src": 5.19
+ },
+ {
+  "t": 5.583,
+  "x": 1053,
+  "y": 356,
+  "kind": "beat",
+  "label": "The total rolls",
+  "src": 5.58
+ },
+ {
+  "t": 5.85,
+  "x": 0,
+  "y": 0,
+  "kind": "crossfade",
+  "label": "dissolve 1",
+  "dur": 0.3,
+  "note": "source 5.85 → 7.88 s cut"
+ },
+ {
+  "t": 6.25,
+  "x": 230,
+  "y": 224,
+  "kind": "beat",
+  "label": "Baggage: the checked bags",
+  "src": 7.98
+ },
+ {
+  "t": 6.8,
+  "x": 368,
+  "y": 334,
+  "kind": "click",
+  "label": "Add a checked bag",
+  "src": 8.54
+ },
+ {
+  "t": 6.9,
+  "x": 230,
+  "y": 233,
+  "kind": "beat",
+  "label": "A checked bag added",
+  "src": 8.64
+ },
+ {
+  "t": 6.9,
+  "x": 1053,
+  "y": 353,
+  "kind": "beat",
+  "label": "The bag lands in Your trip",
+  "src": 8.64
+ },
+ {
+  "t": 6.9,
+  "x": 1153,
+  "y": 561,
+  "kind": "beat",
+  "label": "The total rolls",
+  "src": 8.64
+ }
+]

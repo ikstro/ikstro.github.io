@@ -1,0 +1,9 @@
+[
+  { "t": 0, "x": 891, "y": 596, "kind": "hold", "label": "canvas" },
+  { "t": 0.94, "x": 1064, "y": 422, "kind": "click", "label": "step-click" },
+  { "t": 1.4, "x": 1064, "y": 422, "kind": "state", "label": "panel-open" },
+  { "t": 2.4333, "x": 1064, "y": 422, "kind": "hold", "label": "panel-freeze", "note": "source frame 72 (the settled panel, pointer on the step) frozen for 1.133 s" },
+  { "t": 3.2667, "x": 1064, "y": 422, "kind": "crossfade", "label": "crossfade", "dur": 0.3, "note": "the frozen panel dissolves into source frame 135 (4.5 s) held 0.3 s; the route (2.43-4.47 s) is cut. Camera: no move from t to t+dur" },
+  { "t": 3.5667, "x": 436, "y": 870, "kind": "state", "label": "stats-open" },
+  { "t": 4.7767, "x": 1185, "y": 840, "kind": "state", "label": "chart-done" }
+]

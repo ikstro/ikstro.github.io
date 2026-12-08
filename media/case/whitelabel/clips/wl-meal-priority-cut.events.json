@@ -1,0 +1,108 @@
+[
+ {
+  "t": 0.65,
+  "x": 230,
+  "y": 537,
+  "kind": "beat",
+  "label": "The meals, each with its photo",
+  "note": "time set to 0.65 s as in the 2026-12-01 take: same frames; the re-take stamped it late (1.43 s)",
+  "src": 0.65
+ },
+ {
+  "t": 1.317,
+  "x": 372,
+  "y": 705,
+  "kind": "click",
+  "label": "Add Beef plov",
+  "src": 1.31
+ },
+ {
+  "t": 1.433,
+  "x": 230,
+  "y": 537,
+  "kind": "beat",
+  "label": "Beef plov added",
+  "src": 1.43
+ },
+ {
+  "t": 1.433,
+  "x": 1053,
+  "y": 367,
+  "kind": "beat",
+  "label": "The meal lands in Your trip",
+  "src": 1.43
+ },
+ {
+  "t": 1.433,
+  "x": 1153,
+  "y": 589,
+  "kind": "beat",
+  "label": "The total rolls",
+  "src": 1.43
+ },
+ {
+  "t": 1.967,
+  "x": 0,
+  "y": 0,
+  "kind": "crossfade",
+  "label": "dissolve 1",
+  "dur": 0.3,
+  "note": "source 1.97 → 3.42 s cut"
+ },
+ {
+  "t": 2.367,
+  "x": 1053,
+  "y": 661,
+  "kind": "click",
+  "label": "Continue to extras",
+  "src": 3.52
+ },
+ {
+  "t": 2.483,
+  "x": 433,
+  "y": 183,
+  "kind": "beat",
+  "label": "Extras",
+  "src": 3.63
+ },
+ {
+  "t": 5.267,
+  "x": 771,
+  "y": 763,
+  "kind": "click",
+  "label": "Add priority boarding",
+  "src": 6.41
+ },
+ {
+  "t": 5.367,
+  "x": 433,
+  "y": 604,
+  "kind": "beat",
+  "label": "Priority boarding added",
+  "src": 6.52
+ },
+ {
+  "t": 5.367,
+  "x": 666,
+  "y": 578,
+  "kind": "beat",
+  "label": "The marker moves to the front of the queue",
+  "src": 6.52
+ },
+ {
+  "t": 5.367,
+  "x": 1053,
+  "y": 397,
+  "kind": "beat",
+  "label": "Its row opens in Your trip",
+  "src": 6.52
+ },
+ {
+  "t": 5.367,
+  "x": 1153,
+  "y": 649,
+  "kind": "beat",
+  "label": "The total rolls",
+  "src": 6.52
+ }
+]

@@ -1,0 +1,124 @@
+[
+ {
+  "t": 0.567,
+  "x": 1053,
+  "y": 320,
+  "kind": "click",
+  "label": "View booking",
+  "src": 1.06
+ },
+ {
+  "t": 0.667,
+  "x": 255,
+  "y": 611,
+  "kind": "beat",
+  "label": "Your booking: check-in is open",
+  "src": 1.16
+ },
+ {
+  "t": 1.817,
+  "x": 227,
+  "y": 611,
+  "kind": "click",
+  "label": "Check in",
+  "src": 2.32
+ },
+ {
+  "t": 1.917,
+  "x": 461,
+  "y": 256,
+  "kind": "beat",
+  "label": "Before you check in",
+  "src": 2.42
+ },
+ {
+  "t": 2.45,
+  "x": 0,
+  "y": 0,
+  "kind": "crossfade",
+  "label": "dissolve 1",
+  "dur": 0.3,
+  "note": "source 2.95 → 4.40 s cut"
+ },
+ {
+  "t": 2.883,
+  "x": 71,
+  "y": 670,
+  "kind": "click",
+  "label": "I have read the rules",
+  "src": 4.54
+ },
+ {
+  "t": 3.75,
+  "x": 71,
+  "y": 730,
+  "kind": "click",
+  "label": "No dangerous goods",
+  "src": 5.4
+ },
+ {
+  "t": 4.083,
+  "x": 433,
+  "y": 706,
+  "kind": "beat",
+  "label": "The rules and dangerous goods ticked",
+  "src": 5.74
+ },
+ {
+  "t": 4.7,
+  "x": 1053,
+  "y": 269,
+  "kind": "click",
+  "label": "Continue",
+  "src": 6.35
+ },
+ {
+  "t": 4.8,
+  "x": 461,
+  "y": 256,
+  "kind": "beat",
+  "label": "Seats: 2A stays Alex White's",
+  "src": 6.45
+ },
+ {
+  "t": 6.033,
+  "x": 1053,
+  "y": 342,
+  "kind": "click",
+  "label": "Check in",
+  "src": 7.69
+ },
+ {
+  "t": 7.317,
+  "x": 1053,
+  "y": 342,
+  "kind": "beat",
+  "label": "Checking in",
+  "src": 8.97
+ },
+ {
+  "t": 7.333,
+  "x": 434,
+  "y": 256,
+  "kind": "beat",
+  "label": "You are checked in",
+  "src": 8.99
+ },
+ {
+  "t": 7.967,
+  "x": 0,
+  "y": 0,
+  "kind": "crossfade",
+  "label": "dissolve 2",
+  "dur": 0.3,
+  "note": "source 9.62 → 11.02 s cut"
+ },
+ {
+  "t": 8.667,
+  "x": 433,
+  "y": 356,
+  "kind": "beat",
+  "label": "The boarding pass",
+  "src": 11.41
+ }
+]

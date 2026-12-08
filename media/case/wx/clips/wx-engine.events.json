@@ -1,0 +1,114 @@
+[
+ {
+  "t": 0,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Cover"
+ },
+ {
+  "t": 2.1,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 1"
+ },
+ {
+  "t": 2.6,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Tokens"
+ },
+ {
+  "t": 4.2,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 2"
+ },
+ {
+  "t": 4.7,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Search"
+ },
+ {
+  "t": 6.3,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 3"
+ },
+ {
+  "t": 6.8,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Fares"
+ },
+ {
+  "t": 8.4,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 4"
+ },
+ {
+  "t": 8.9,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Seats"
+ },
+ {
+  "t": 10.5,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 5"
+ },
+ {
+  "t": 11.0,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Baggage"
+ },
+ {
+  "t": 12.6,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 6"
+ },
+ {
+  "t": 13.1,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Review"
+ },
+ {
+  "t": 14.7,
+  "x": 960,
+  "y": 750,
+  "kind": "crossfade",
+  "dur": 0.5,
+  "label": "cut 7"
+ },
+ {
+  "t": 15.2,
+  "x": 960,
+  "y": 750,
+  "kind": "beat",
+  "label": "Pay"
+ }
+]

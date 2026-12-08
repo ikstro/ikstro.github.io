@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <!-- Muse (Claude Code skill): drawn for the portfolio, the skill has no icon of its own. Flat: a painter's
+       palette (owner 2026-12-07: simple, flat, no gradients). -->
+  <rect width="128" height="128" rx="28" fill="#ff6b4a"/>
+  <path d="M64 26C40 26 24 42 24 62c0 20 16 38 38 38 7 0 10-4 10-9 0-6-5-8-5-13 0-4 3-7 8-7h10c11 0 19-7 19-17 0-16-17-28-40-28z" fill="#ffffff"/>
+  <circle cx="44" cy="62" r="7" fill="#ff6b4a"/>
+  <circle cx="52" cy="44" r="7" fill="#ff6b4a"/>
+  <circle cx="72" cy="40" r="7" fill="#ff6b4a"/>
+  <circle cx="88" cy="52" r="7" fill="#ff6b4a"/>
+</svg>

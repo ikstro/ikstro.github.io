@@ -1,0 +1,42 @@
+[
+ {
+  "t": 0.4,
+  "x": 560,
+  "y": 370,
+  "kind": "beat",
+  "label": "Topic typed",
+  "src": 0.4
+ },
+ {
+  "t": 2.25,
+  "x": 360,
+  "y": 620,
+  "kind": "click",
+  "label": "Create post",
+  "src": 2.25
+ },
+ {
+  "t": 2.51,
+  "x": 515,
+  "y": 640,
+  "kind": "beat",
+  "label": "Building",
+  "src": 2.51
+ },
+ {
+  "t": 4.1,
+  "x": 1008,
+  "y": 453,
+  "kind": "beat",
+  "label": "Ready",
+  "src": 4.1
+ },
+ {
+  "t": 4.2,
+  "x": 1008,
+  "y": 453,
+  "kind": "beat",
+  "label": "The reel plays",
+  "src": 4.2
+ }
+]

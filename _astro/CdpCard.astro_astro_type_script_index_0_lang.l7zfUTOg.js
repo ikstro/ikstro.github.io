@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["_astro/card.DaMs19pS.js","_astro/preload-helper.DHhhL8Zf.js","_astro/cdp-delay-hero.data.DOSCDhTE.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper.DHhhL8Zf.js";e(()=>import(`./card.DaMs19pS.js`).then(e=>e.mountCards()),__vite__mapDeps([0,1,2]));

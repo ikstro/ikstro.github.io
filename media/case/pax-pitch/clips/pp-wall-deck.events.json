@@ -1,0 +1,139 @@
+[
+ {
+  "t": 0,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "The wall plays",
+  "src": "pp-wall 0"
+ },
+ {
+  "t": 2.3,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "All ten playing",
+  "src": "pp-wall 2.3"
+ },
+ {
+  "t": 6,
+  "x": 0,
+  "y": 0,
+  "kind": "crossfade",
+  "label": "wall → deck",
+  "dur": 0.3,
+  "note": "pp-wall ends, pp-deck starts"
+ },
+ {
+  "t": 6.75,
+  "x": 603,
+  "y": 110,
+  "kind": "click",
+  "label": "Decks tab",
+  "src": "pp-deck 0.45"
+ },
+ {
+  "t": 7.45,
+  "x": 996,
+  "y": 298,
+  "kind": "click",
+  "label": "Present",
+  "src": "pp-deck 1.15"
+ },
+ {
+  "t": 7.7,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "Deck opens full screen",
+  "src": "pp-deck 1.4"
+ },
+ {
+  "t": 8.5,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "The Activation Layer (fast-forward)",
+  "src": "pp-deck 2.2"
+ },
+ {
+  "t": 10.17,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "Three products around one traveller (fast-forward)",
+  "src": "pp-deck 3.87"
+ },
+ {
+  "t": 11.53,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "One traveller through the whole machine (fast-forward)",
+  "src": "pp-deck 5.23"
+ },
+ {
+  "t": 14.1,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "How the platform fits together (fast-forward)",
+  "src": "pp-deck 7.8"
+ },
+ {
+  "t": 15.47,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "How CXP turns data into action (fast-forward)",
+  "src": "pp-deck 9.17"
+ },
+ {
+  "t": 16.83,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "A journey that runs itself (fast-forward)",
+  "src": "pp-deck 10.53"
+ },
+ {
+  "t": 18.27,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "From template to launch in minutes (fast-forward)",
+  "src": "pp-deck 11.97"
+ },
+ {
+  "t": 19.7,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "The airline's own storefront (fast-forward)",
+  "src": "pp-deck 13.4"
+ },
+ {
+  "t": 21.07,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "One API in front of the industry's content (fast-forward)",
+  "src": "pp-deck 14.77"
+ },
+ {
+  "t": 22.43,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "The finale arc (fast-forward)",
+  "src": "pp-deck 16.13"
+ },
+ {
+  "t": 26.33,
+  "x": 720,
+  "y": 450,
+  "kind": "beat",
+  "label": "Arc complete, real-speed hold",
+  "src": "pp-deck 20.03"
+ }
+]

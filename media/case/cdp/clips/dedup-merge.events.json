@@ -1,0 +1,37 @@
+[
+  {
+    "t": 0,
+    "x": 934,
+    "y": 529,
+    "kind": "hold",
+    "label": "start"
+  },
+  {
+    "t": 0.83,
+    "x": 1223,
+    "y": 369,
+    "kind": "click",
+    "label": "pick-dob"
+  },
+  {
+    "t": 1.43,
+    "x": 1223,
+    "y": 445,
+    "kind": "click",
+    "label": "pick-citizenship"
+  },
+  {
+    "t": 2.14,
+    "x": 1290,
+    "y": 845,
+    "kind": "click",
+    "label": "merge-click"
+  },
+  {
+    "t": 2.31,
+    "x": 1290,
+    "y": 845,
+    "kind": "state",
+    "label": "merged"
+  }
+]

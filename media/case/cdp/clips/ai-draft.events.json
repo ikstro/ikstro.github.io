@@ -1,0 +1,51 @@
+[
+  {
+    "t": 0,
+    "x": 820,
+    "y": 560,
+    "kind": "hold",
+    "label": "start"
+  },
+  {
+    "t": 0.36,
+    "x": 820,
+    "y": 560,
+    "kind": "key",
+    "label": "prompt-open"
+  },
+  {
+    "t": 0.99,
+    "x": 1385,
+    "y": 815,
+    "kind": "click",
+    "label": "prompt-focus"
+  },
+  {
+    "t": 2.16,
+    "x": 1385,
+    "y": 815,
+    "kind": "state",
+    "label": "typed"
+  },
+  {
+    "t": 2.57,
+    "x": 1366,
+    "y": 857,
+    "kind": "click",
+    "label": "sent"
+  },
+  {
+    "t": 3.2,
+    "x": 1366,
+    "y": 857,
+    "kind": "state",
+    "label": "answer"
+  },
+  {
+    "t": 5.61,
+    "x": 1240,
+    "y": 640,
+    "kind": "state",
+    "label": "answer-done"
+  }
+]

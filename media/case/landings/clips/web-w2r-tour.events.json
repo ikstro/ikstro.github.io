@@ -1,0 +1,65 @@
+[
+ {
+  "t": 0,
+  "label": "Hero",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 2.5,
+  "label": "Evening",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 5,
+  "label": "Day picker",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 8.44,
+  "label": "Who is riding",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 11.24,
+  "label": "Clubs",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 13.74,
+  "label": "Route details",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 16.24,
+  "label": "One link",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 18.88,
+  "label": "Toolkit",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 21.38,
+  "label": "End",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ }
+]

@@ -1,0 +1,58 @@
+[
+ {
+  "t": 0.467,
+  "x": 433,
+  "y": 910,
+  "kind": "beat",
+  "label": "The assembled order",
+  "src": 0.46
+ },
+ {
+  "t": 2.583,
+  "x": 1053,
+  "y": 316,
+  "kind": "click",
+  "label": "Pay",
+  "src": 2.59
+ },
+ {
+  "t": 2.733,
+  "x": 1053,
+  "y": 322,
+  "kind": "beat",
+  "label": "Pay: the calm wait",
+  "src": 2.74
+ },
+ {
+  "t": 4.083,
+  "x": 433,
+  "y": 257,
+  "kind": "beat",
+  "label": "Paid: the order closes into a ticket",
+  "src": 4.09
+ },
+ {
+  "t": 4.117,
+  "x": 701,
+  "y": 257,
+  "kind": "beat",
+  "label": "The reference settles, the Paid tick draws",
+  "src": 4.11
+ },
+ {
+  "t": 4.533,
+  "x": 1053,
+  "y": 307,
+  "kind": "beat",
+  "label": "What happens next arrives",
+  "src": 4.53
+ },
+ {
+  "t": 4.883,
+  "x": 433,
+  "y": 257,
+  "kind": "beat",
+  "label": "Confirmed",
+  "src": 4.89
+ }
+]

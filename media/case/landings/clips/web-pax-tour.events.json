@@ -1,0 +1,58 @@
+[
+ {
+  "t": 0,
+  "label": "Hero",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 2.5,
+  "label": "Journeys",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 5.14,
+  "label": "Prompt to launch",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 7.78,
+  "label": "Segments",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 11.06,
+  "label": "One passenger",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 14.5,
+  "label": "Help desk",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 17,
+  "label": "Reports",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 19.5,
+  "label": "End",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ }
+]

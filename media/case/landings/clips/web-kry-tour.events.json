@@ -1,0 +1,65 @@
+[
+ {
+  "t": 0,
+  "label": "Hero",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 3.4,
+  "label": "Try it",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 6.6,
+  "label": "Talk to the duck",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 9.6,
+  "label": "Wrong layout",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 12.4,
+  "label": "Check",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 15.2,
+  "label": "Say it",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 18,
+  "label": "Print Screen",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 20.8,
+  "label": "Privacy",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ },
+ {
+  "t": 23.5,
+  "label": "End",
+  "x": 720,
+  "y": 450,
+  "kind": "beat"
+ }
+]
