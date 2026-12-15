@@ -1,0 +1,9 @@
+<!doctype html>
+<!-- 2026-12-15: the Ostriv live demo on ikstro.com. The product page has no demo path of its own, so the demo app is
+     forwarded here: the query string and the hash are kept; with none, the clinic example opens on its overview. -->
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ostriv · live demo</title>
+<meta http-equiv="refresh" content="0;url=https://ostriv.ikstro-design.workers.dev/?site=ambulatory&amp;theme=light&amp;now=10.5">
+<script>location.replace('https://ostriv.ikstro-design.workers.dev/' + (location.search || '?site=ambulatory&theme=light&now=10.5') + (location.hash || '#/overview'));</script>
+</head><body><p><a href="https://ostriv.ikstro-design.workers.dev/?site=ambulatory&amp;theme=light&amp;now=10.5">Ostriv · live demo</a></p></body></html>

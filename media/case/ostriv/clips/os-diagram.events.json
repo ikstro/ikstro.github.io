@@ -1,0 +1,16 @@
+[
+ {
+  "t": 0,
+  "label": "Diagram",
+  "x": 980,
+  "y": 470,
+  "kind": "beat"
+ },
+ {
+  "t": 1.817,
+  "label": "Appliances on the generator",
+  "x": 420,
+  "y": 520,
+  "kind": "beat"
+ }
+]

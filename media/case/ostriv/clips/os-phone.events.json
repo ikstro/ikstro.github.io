@@ -1,0 +1,30 @@
+[
+ {
+  "t": 0,
+  "label": "Overview",
+  "x": 300,
+  "y": 600,
+  "kind": "beat"
+ },
+ {
+  "t": 0.8,
+  "label": "The day",
+  "x": 300,
+  "y": 600,
+  "kind": "beat"
+ },
+ {
+  "t": 6.25,
+  "label": "Plan",
+  "x": 339,
+  "y": 796,
+  "kind": "beat"
+ },
+ {
+  "t": 9.867,
+  "label": "Back to the overview",
+  "x": 68,
+  "y": 796,
+  "kind": "beat"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "t": 0,
+  "label": "Schedule",
+  "x": 980,
+  "y": 470,
+  "kind": "beat"
+ },
+ {
+  "t": 1.75,
+  "label": "Paint a half hour",
+  "x": 678,
+  "y": 539,
+  "kind": "beat"
+ },
+ {
+  "t": 4.317,
+  "label": "Back to the schedule",
+  "x": 678,
+  "y": 539,
+  "kind": "beat"
+ }
+]

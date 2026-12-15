@@ -1,0 +1,30 @@
+[
+ {
+  "t": 0,
+  "label": "Overview",
+  "x": 980,
+  "y": 470,
+  "kind": "beat"
+ },
+ {
+  "t": 1.883,
+  "label": "Critical mode",
+  "x": 513,
+  "y": 32,
+  "kind": "beat"
+ },
+ {
+  "t": 5.4,
+  "label": "Balanced mode",
+  "x": 431,
+  "y": 32,
+  "kind": "beat"
+ },
+ {
+  "t": 8.917,
+  "label": "Maximum mode",
+  "x": 342,
+  "y": 32,
+  "kind": "beat"
+ }
+]

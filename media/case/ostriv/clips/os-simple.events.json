@@ -1,0 +1,23 @@
+[
+ {
+  "t": 0,
+  "label": "Detailed",
+  "x": 300,
+  "y": 600,
+  "kind": "beat"
+ },
+ {
+  "t": 1.8,
+  "label": "Simple view",
+  "x": 107,
+  "y": 84,
+  "kind": "beat"
+ },
+ {
+  "t": 5.717,
+  "label": "Detailed view",
+  "x": 283,
+  "y": 84,
+  "kind": "beat"
+ }
+]
