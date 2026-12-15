@@ -52,8 +52,7 @@
         "White Label Engine, a booking engine for any airline (solo, in progress): Per-airline component variants in the admin and the whole style in one JSON file: a new airline styled in a day instead of about a month; swapping components for tests raises conversion.",
         "White Label Engine, a booking engine for any airline (solo, in progress): Designing the next step: a front end that adapts to each passenger, composed from Paximizer CDP advice.",
         "PAX Pitch, a presentation and content studio: The weekly output of a marketing department, without the department: research, a two-week content plan, decks with 65 slide types, narration and video, Telegram approvals, cross-posting to paximizer.com, all from a web admin; decks generated on the server by an AI model in minutes, not days (358 of 369 commits).",
-        "PAX-KB, a knowledge base for AI agents: Documented the legacy front end and back end, indexed 10,005 fragments into a RAG and built an MCP server with 8 tools for 27 agents: any product question, business rule or line of code, answered in seconds, not hours — less training for colleagues, fewer tokens.",
-        "paximizer.com: Site, promo kit and sales materials from one person, no agency; moved the site from Webflow to Astro with all 91 legacy URLs kept."
+        "PAX-KB, a knowledge base for AI agents: Documented the legacy front end and back end, indexed 10,005 fragments into a RAG and built an MCP server with 8 tools for 27 agents: any product question, business rule or line of code, answered in seconds, not hours — less training for colleagues, fewer tokens."
       ]
     },
     {
@@ -91,23 +90,35 @@
   ],
   "projects": [
     {
+      "name": "Ostriv",
+      "description": "An app that turns blackouts into a plan. Own product, 2026, live demo.",
+      "url": "https://ikstro.com/ostriv/",
+      "highlights": [
+        "Grid, generator, solar, power stations and DIY batteries in one plan: how long a home holds, in days, not hours, and what to switch off. Phone and desktop, from research to a working product in about 3.5 weeks."
+      ]
+    },
+    {
       "name": "Wind2Ride",
       "description": "A route planner for cyclists that reads the wind. Solo product, 2025 to present.",
       "url": "https://wind2ride.app",
       "highlights": [
-        "Took it from idea to the App Store and Google Play alone — a small product team's work in spare time: research, design, an AI-assisted build, beta tests with in-app reports, releases, support.",
-        "600+ riders, 10 API integrations, 415+ commits, 9 releases; clubs and group rides."
+        "Took it from idea to the App Store and Google Play alone — a small product team's work in spare time: research, design, an AI-assisted build, beta tests, releases. 600+ riders, 10 API integrations."
       ]
+    },
+    {
+      "name": "Project K2",
+      "description": "Drone development project: admin panel and phone app. Own product, 2026; NDA, on request.",
+      "url": "https://ikstro.com/work/project-k2/",
+      "highlights": []
     },
     {
       "name": "Tools and open source",
       "description": "Skills, plugins and apps built for real, repeated work — each removes a manual step for good.",
       "url": "https://github.com/ikstro",
       "highlights": [
-        "Kryakl: a free Windows app to work faster and learn English along the way; offline, nothing leaves the computer; began as a tool for myself, now used by friends.",
+        "Kryakl: a free offline Windows app to work faster and learn English along the way; now used by friends.",
         "Muse: a Claude Code skill that finds a design direction and builds it within the design system; open source; it did a studio's design exploration for this site in one session.",
-        "Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open source.",
-        "Chameleon and Follow the Path: Figma plugins on Figma Community."
+        "Tutor: Claude Code plugin + VS Code panel: coding sessions become language lessons; open source."
       ]
     }
   ],
@@ -143,12 +154,6 @@
       ]
     },
     {
-      "name": "Automation & work tracking",
-      "keywords": [
-        "Workflows, tasks and time: from self-built databases to Notion and trackers."
-      ]
-    },
-    {
       "name": "Talking to AI — and arguing with it",
       "keywords": [
         "Plan first, approved before any work starts; clear rules for what it may and may not do; I weigh its proposals, argue when they're wrong, and ask for options, not just answers."
@@ -164,12 +169,6 @@
       "name": "Owning the problem",
       "keywords": [
         "From the first question to the shipped thing; remote, across time zones, in English."
-      ]
-    },
-    {
-      "name": "If a tool is missing, I build it",
-      "keywords": [
-        "A tutor for my English, a status bar for my limits, palettes for Figma."
       ]
     },
     {
@@ -218,6 +217,6 @@
   "meta": {
     "canonical": "https://ikstro.com/cv/",
     "version": "v1.0.0",
-    "lastModified": "2026-12-08T09:17:55"
+    "lastModified": "2026-12-15T18:53:37"
   }
 }
