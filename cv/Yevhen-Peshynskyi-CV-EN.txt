@@ -79,7 +79,7 @@ Graphic Designer — Freelance and agencies
 PROJECTS
 
 Ostriv
-An app that turns blackouts into a plan. Own product, 2026, live demo. · ikstro.com/ostriv
+An app that turns blackouts into a plan. Own product, 2026, live demo. · ostriv.app
 - Grid, generator, solar, power stations and DIY batteries in one plan: how long a home holds, in
   days, not hours, and what to switch off. Phone and desktop, from research to a working product in
   about 3.5 weeks.

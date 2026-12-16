@@ -2485,7 +2485,9 @@
       (function () {
         try {
           var KEY = 'from-offer', path = location.pathname, store = sessionStorage;
-          if (path.indexOf('/uk/offer/') === 0) store.setItem(KEY, '1');
+          /* links from the per-company decks (another site, new tab) carry ?from=offer */
+          var fromDeck = /[?&]from=offer(&|$)/.test(location.search);
+          if (path.indexOf('/uk/offer/') === 0 || fromDeck) store.setItem(KEY, '1');
           else if (path === '/uk/' || path === '/') store.removeItem(KEY);
           if (!store.getItem(KEY)) return;
           var PDF = '/uk/offer/Yevhen-Peshynskyi-CV-UA.pdf';

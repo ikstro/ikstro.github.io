@@ -92,7 +92,7 @@
     {
       "name": "Ostriv",
       "description": "An app that turns blackouts into a plan. Own product, 2026, live demo.",
-      "url": "https://ikstro.com/ostriv/",
+      "url": "https://ostriv.app/",
       "highlights": [
         "Grid, generator, solar, power stations and DIY batteries in one plan: how long a home holds, in days, not hours, and what to switch off. Phone and desktop, from research to a working product in about 3.5 weeks."
       ]
@@ -217,6 +217,6 @@
   "meta": {
     "canonical": "https://ikstro.com/cv/",
     "version": "v1.0.0",
-    "lastModified": "2026-12-15T18:53:37"
+    "lastModified": "2026-12-16T14:03:36"
   }
 }
